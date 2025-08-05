@@ -1,0 +1,7 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+gcp-service-account-key.json
+*.zip
+!/iac/functions/frontend_chatbot/dialogflow_layer.zip
